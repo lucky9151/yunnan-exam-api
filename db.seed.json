@@ -1,0 +1,1327 @@
+{
+  "users": [
+    {
+      "id": "teacher-001",
+      "username": "teacher01",
+      "password": "123456",
+      "name": "张老师",
+      "role": "teacher",
+      "school": "昆明市第一中学",
+      "isActive": true,
+      "createdAt": "2025-09-01T08:00:00.000Z"
+    },
+    {
+      "id": "admin-001",
+      "username": "admin01",
+      "password": "123456",
+      "name": "管理员",
+      "role": "admin",
+      "school": "系统管理",
+      "isActive": true,
+      "createdAt": "2025-09-01T08:00:00.000Z"
+    },
+    {
+      "id": "admin-000",
+      "username": "admin",
+      "password": "123456",
+      "name": "系统管理员",
+      "role": "admin",
+      "school": "系统管理",
+      "isActive": true,
+      "createdAt": "2025-09-01T08:00:00.000Z"
+    },
+    {
+      "id": "student-001",
+      "username": "2025001",
+      "password": "123456",
+      "name": "李明",
+      "role": "student",
+      "school": "昆明市第一中学",
+      "grade": "高二",
+      "className": "高二(1)班",
+      "gender": "男",
+      "email": "liming@example.com",
+      "isActive": true,
+      "createdAt": "2025-09-01T08:00:00.000Z",
+      "lastLogin": "2026-06-17T10:30:00.000Z"
+    },
+    {
+      "id": "student-002",
+      "username": "2025002",
+      "password": "123456",
+      "name": "王芳",
+      "role": "student",
+      "school": "昆明市第一中学",
+      "grade": "高二",
+      "className": "高二(1)班",
+      "gender": "女",
+      "email": "wangfang@example.com",
+      "isActive": true,
+      "createdAt": "2025-09-02T08:00:00.000Z",
+      "lastLogin": "2026-06-16T15:20:00.000Z"
+    },
+    {
+      "id": "student-003",
+      "username": "2025003",
+      "password": "123456",
+      "name": "陈伟",
+      "role": "student",
+      "school": "昆明市第一中学",
+      "grade": "高二",
+      "className": "高二(2)班",
+      "gender": "男",
+      "email": "chenwei@example.com",
+      "isActive": true,
+      "createdAt": "2025-09-03T08:00:00.000Z",
+      "lastLogin": "2026-06-17T09:00:00.000Z"
+    },
+    {
+      "id": "student-004",
+      "username": "2025004",
+      "password": "123456",
+      "name": "刘洋",
+      "role": "student",
+      "school": "昆明市第一中学",
+      "grade": "高二",
+      "className": "高二(2)班",
+      "gender": "女",
+      "email": "liuyang@example.com",
+      "isActive": true,
+      "createdAt": "2025-09-03T08:00:00.000Z",
+      "lastLogin": "2026-06-15T14:10:00.000Z"
+    },
+    {
+      "id": "student-005",
+      "username": "2025005",
+      "password": "123456",
+      "name": "赵强",
+      "role": "student",
+      "school": "昆明市第一中学",
+      "grade": "高三",
+      "className": "高三(3)班",
+      "gender": "男",
+      "email": "zhaoqiang@example.com",
+      "isActive": true,
+      "createdAt": "2025-09-04T08:00:00.000Z",
+      "lastLogin": "2026-06-17T07:45:00.000Z"
+    },
+    {
+      "id": "student-006",
+      "username": "2025006",
+      "password": "123456",
+      "name": "孙丽",
+      "role": "student",
+      "school": "昆明市第二中学",
+      "grade": "高三",
+      "className": "高三(1)班",
+      "gender": "女",
+      "email": "sunli@example.com",
+      "isActive": true,
+      "createdAt": "2025-09-05T08:00:00.000Z",
+      "lastLogin": "2026-06-14T16:30:00.000Z"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_test_001",
+      "type": "single_choice",
+      "subject": "info-tech",
+      "chapter": "第一章",
+      "knowledgePoint": "信息技术基础",
+      "difficulty": "easy",
+      "content": "下列哪个不是计算机的输入设备？",
+      "options": [
+        "A. 键盘",
+        "B. 鼠标",
+        "C. 打印机",
+        "D. 扫描仪"
+      ],
+      "answer": "C",
+      "score": 2,
+      "createdAt": "2026-06-17T07:30:08.305Z"
+    },
+    {
+      "id": "q_test_002",
+      "type": "single_choice",
+      "subject": "info-tech",
+      "chapter": "第一章",
+      "knowledgePoint": "信息技术基础",
+      "difficulty": "medium",
+      "content": "计算机中CPU是指什么？",
+      "options": [
+        "A. 中央处理器",
+        "B. 内存",
+        "C. 硬盘",
+        "D. 显卡"
+      ],
+      "answer": "A",
+      "score": 2,
+      "createdAt": "2026-06-17T07:30:08.306Z"
+    },
+    {
+      "id": "q_test_003",
+      "type": "true_false",
+      "subject": "info-tech",
+      "chapter": "第二章",
+      "knowledgePoint": "操作系统",
+      "difficulty": "easy",
+      "content": "Windows是一个开源的操作系统",
+      "answer": "错误",
+      "score": 1,
+      "createdAt": "2026-06-17T07:30:08.306Z"
+    },
+    {
+      "id": "q_test_004",
+      "type": "multi_choice",
+      "subject": "info-tech",
+      "chapter": "第三章",
+      "knowledgePoint": "办公软件",
+      "difficulty": "medium",
+      "content": "下列哪些是Microsoft Office的组件？（多选）",
+      "options": [
+        "A. Word",
+        "B. Excel",
+        "C. Photoshop",
+        "D. PowerPoint"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "score": 3,
+      "createdAt": "2026-06-17T07:30:08.306Z"
+    },
+    {
+      "id": "q_test_005",
+      "type": "fill_blank",
+      "subject": "info-tech",
+      "chapter": "第四章",
+      "knowledgePoint": "网络基础",
+      "difficulty": "easy",
+      "content": "HTTP协议默认使用的端口号是____",
+      "answer": "80",
+      "score": 2,
+      "createdAt": "2026-06-17T07:30:08.306Z"
+    },
+    {
+      "id": "q_0007",
+      "type": "single_choice",
+      "subject": "info-tech",
+      "chapter": "第一章",
+      "knowledgePoint": "信息技术基础",
+      "difficulty": "easy",
+      "content": "1KB等于多少字节？",
+      "options": [
+        "1000",
+        "1024",
+        "512",
+        "2048"
+      ],
+      "answer": "B",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0008",
+      "type": "single_choice",
+      "subject": "info-tech",
+      "chapter": "第二章",
+      "knowledgePoint": "办公软件应用",
+      "difficulty": "easy",
+      "content": "Windows系统中，复制文件的快捷键是？",
+      "options": [
+        "Ctrl+C",
+        "Ctrl+V",
+        "Ctrl+X",
+        "Ctrl+A"
+      ],
+      "answer": "A",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0009",
+      "type": "single_choice",
+      "subject": "info-tech",
+      "chapter": "第一章",
+      "knowledgePoint": "信息技术基础",
+      "difficulty": "easy",
+      "content": "计算机中CPU的全称是？",
+      "options": [
+        "中央处理器",
+        "内存",
+        "硬盘",
+        "显卡"
+      ],
+      "answer": "A",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0010",
+      "type": "single_choice",
+      "subject": "info-tech",
+      "chapter": "第二章",
+      "knowledgePoint": "办公软件应用",
+      "difficulty": "easy",
+      "content": "以下哪个不是操作系统软件？",
+      "options": [
+        "Windows",
+        "Linux",
+        "Word",
+        "macOS"
+      ],
+      "answer": "C",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0011",
+      "type": "single_choice",
+      "subject": "info-tech",
+      "chapter": "第二章",
+      "knowledgePoint": "办公软件应用",
+      "difficulty": "medium",
+      "content": "在Excel中，求和函数是？",
+      "options": [
+        "SUM",
+        "AVG",
+        "COUNT",
+        "MAX"
+      ],
+      "answer": "A",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0012",
+      "type": "single_choice",
+      "subject": "info-tech",
+      "chapter": "第三章",
+      "knowledgePoint": "网络技术基础",
+      "difficulty": "medium",
+      "content": "IPv4地址由多少位二进制数组成？",
+      "options": [
+        "16位",
+        "32位",
+        "64位",
+        "128位"
+      ],
+      "answer": "B",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0013",
+      "type": "single_choice",
+      "subject": "info-tech",
+      "chapter": "第一章",
+      "knowledgePoint": "信息技术基础",
+      "difficulty": "medium",
+      "content": "以下哪种文件格式属于图像文件？",
+      "options": [
+        ".mp3",
+        ".docx",
+        ".jpg",
+        ".exe"
+      ],
+      "answer": "C",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0014",
+      "type": "single_choice",
+      "subject": "info-tech",
+      "chapter": "第二章",
+      "knowledgePoint": "办公软件应用",
+      "difficulty": "medium",
+      "content": "在PowerPoint中，插入图片应使用哪个选项卡？",
+      "options": [
+        "开始",
+        "插入",
+        "设计",
+        "动画"
+      ],
+      "answer": "B",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0015",
+      "type": "single_choice",
+      "subject": "info-tech",
+      "chapter": "第三章",
+      "knowledgePoint": "程序设计基础",
+      "difficulty": "medium",
+      "content": "算法的特征不包括以下哪项？",
+      "options": [
+        "有穷性",
+        "确定性",
+        "可行性",
+        "可变性"
+      ],
+      "answer": "D",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0016",
+      "type": "single_choice",
+      "subject": "info-tech",
+      "chapter": "第三章",
+      "knowledgePoint": "程序设计基础",
+      "difficulty": "medium",
+      "content": "二进制数1010转换为十进制是多少？",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "answer": "B",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0017",
+      "type": "single_choice",
+      "subject": "info-tech",
+      "chapter": "第三章",
+      "knowledgePoint": "网络技术基础",
+      "difficulty": "medium",
+      "content": "计算机网络按覆盖范围分类，局域网的英文缩写是？",
+      "options": [
+        "WAN",
+        "MAN",
+        "LAN",
+        "PAN"
+      ],
+      "answer": "C",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0018",
+      "type": "single_choice",
+      "subject": "info-tech",
+      "chapter": "第四章",
+      "knowledgePoint": "信息安全",
+      "difficulty": "medium",
+      "content": "信息安全的CIA三要素不包括？",
+      "options": [
+        "机密性",
+        "完整性",
+        "可用性",
+        "公开性"
+      ],
+      "answer": "D",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0019",
+      "type": "single_choice",
+      "subject": "info-tech",
+      "chapter": "第三章",
+      "knowledgePoint": "程序设计基础",
+      "difficulty": "hard",
+      "content": "在Python中，表达式 [i*2 for i in range(5)] 的结果是？",
+      "options": [
+        "[0,2,4,6,8]",
+        "[1,3,5,7,9]",
+        "[0,1,2,3,4]",
+        "[2,4,6,8,10]"
+      ],
+      "answer": "A",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0020",
+      "type": "single_choice",
+      "subject": "info-tech",
+      "chapter": "第三章",
+      "knowledgePoint": "网络技术基础",
+      "difficulty": "hard",
+      "content": "TCP协议与UDP协议的主要区别是？",
+      "options": [
+        "TCP有连接、UDP无连接",
+        "UDP可靠、TCP不可靠",
+        "两者都面向连接",
+        "两者都是无连接的"
+      ],
+      "answer": "A",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0021",
+      "type": "single_choice",
+      "subject": "info-tech",
+      "chapter": "第四章",
+      "knowledgePoint": "数据库基础",
+      "difficulty": "hard",
+      "content": "数据库的范式理论中，第三范式(3NF)要求？",
+      "options": [
+        "消除非主属性对码的部分依赖",
+        "消除非主属性对码的传递依赖",
+        "消除主属性对候选码的传递依赖",
+        "以上都不是"
+      ],
+      "answer": "B",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0022",
+      "type": "multi_choice",
+      "subject": "info-tech",
+      "chapter": "第一章",
+      "knowledgePoint": "信息技术基础",
+      "difficulty": "easy",
+      "content": "以下哪些是Microsoft Office的组件？（多选）",
+      "options": [
+        "Word",
+        "Excel",
+        "Photoshop",
+        "PowerPoint"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "score": 3,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0023",
+      "type": "multi_choice",
+      "subject": "info-tech",
+      "chapter": "第一章",
+      "knowledgePoint": "硬件基础",
+      "difficulty": "easy",
+      "content": "以下哪些属于输入设备？（多选）",
+      "options": [
+        "键盘",
+        "显示器",
+        "鼠标",
+        "打印机"
+      ],
+      "answer": [
+        "A",
+        "C"
+      ],
+      "score": 3,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0024",
+      "type": "multi_choice",
+      "subject": "info-tech",
+      "chapter": "第三章",
+      "knowledgePoint": "网络技术基础",
+      "difficulty": "medium",
+      "content": "计算机网络的主要功能包括？（多选）",
+      "options": [
+        "资源共享",
+        "信息传输",
+        "分布式处理",
+        "提高计算速度"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "score": 3,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0025",
+      "type": "multi_choice",
+      "subject": "info-tech",
+      "chapter": "第四章",
+      "knowledgePoint": "信息安全",
+      "difficulty": "hard",
+      "content": "信息安全威胁主要包括？（多选）",
+      "options": [
+        "病毒攻击",
+        "黑客入侵",
+        "自然灾害",
+        "人为失误"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "score": 3,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0026",
+      "type": "multi_choice",
+      "subject": "info-tech",
+      "chapter": "第三章",
+      "knowledgePoint": "网络技术基础",
+      "difficulty": "medium",
+      "content": "以下哪些是正确的IP地址格式？（多选）",
+      "options": [
+        "192.168.1.1",
+        "255.255.255.0",
+        "300.100.50.25",
+        "10.0.0.1"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "score": 3,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0028",
+      "type": "true_false",
+      "subject": "info-tech",
+      "chapter": "第一章",
+      "knowledgePoint": "硬件基础",
+      "difficulty": "easy",
+      "content": "CPU是计算机的核心部件",
+      "answer": "正确",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0029",
+      "type": "true_false",
+      "subject": "info-tech",
+      "chapter": "第一章",
+      "knowledgePoint": "数据表示",
+      "difficulty": "easy",
+      "content": "1MB等于1000KB",
+      "answer": "错误",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0030",
+      "type": "true_false",
+      "subject": "info-tech",
+      "chapter": "第四章",
+      "knowledgePoint": "信息安全",
+      "difficulty": "medium",
+      "content": "防火墙可以防止所有网络攻击",
+      "answer": "错误",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0031",
+      "type": "true_false",
+      "subject": "info-tech",
+      "chapter": "第三章",
+      "knowledgePoint": "程序设计基础",
+      "difficulty": "easy",
+      "content": "算法必须有输入和输出",
+      "answer": "正确",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0032",
+      "type": "true_false",
+      "subject": "info-tech",
+      "chapter": "第三章",
+      "knowledgePoint": "网络技术基础",
+      "difficulty": "easy",
+      "content": "HTTP协议默认使用80端口",
+      "answer": "正确",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0033",
+      "type": "true_false",
+      "subject": "info-tech",
+      "chapter": "第三章",
+      "knowledgePoint": "程序设计基础",
+      "difficulty": "medium",
+      "content": "Python是一种编译型语言",
+      "answer": "错误",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0034",
+      "type": "true_false",
+      "subject": "info-tech",
+      "chapter": "第四章",
+      "knowledgePoint": "数据库基础",
+      "difficulty": "medium",
+      "content": "数据库中的主键可以为空值",
+      "answer": "错误",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0036",
+      "type": "fill_blank",
+      "subject": "info-tech",
+      "chapter": "第一章",
+      "knowledgePoint": "数据表示",
+      "difficulty": "easy",
+      "content": "1GB等于____MB",
+      "answer": "1024",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0037",
+      "type": "fill_blank",
+      "subject": "info-tech",
+      "chapter": "第一章",
+      "knowledgePoint": "硬件基础",
+      "difficulty": "easy",
+      "content": "计算机中，CPU的中文名称是____处理器",
+      "answer": "中央",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0038",
+      "type": "fill_blank",
+      "subject": "info-tech",
+      "chapter": "第二章",
+      "knowledgePoint": "办公软件应用",
+      "difficulty": "medium",
+      "content": "在Excel中，求平均值的函数名是____",
+      "answer": "AVERAGE",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0039",
+      "type": "fill_blank",
+      "subject": "info-tech",
+      "chapter": "第三章",
+      "knowledgePoint": "网络技术基础",
+      "difficulty": "medium",
+      "content": "IPv4地址由____位二进制组成",
+      "answer": "32",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0040",
+      "type": "single_choice",
+      "subject": "general-tech",
+      "chapter": "第一章",
+      "knowledgePoint": "技术与设计基础",
+      "difficulty": "easy",
+      "content": "工艺的一般过程正确的是？",
+      "options": [
+        "方案设计→制作→试验→评估优化",
+        "制作→方案设计→试验→评估优化",
+        "方案设计→制作→评估优化→试验",
+        "试验→方案设计→制作→评估优化"
+      ],
+      "answer": "A",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0041",
+      "type": "single_choice",
+      "subject": "general-tech",
+      "chapter": "第一章",
+      "knowledgePoint": "材料与工艺",
+      "difficulty": "easy",
+      "content": "以下材料中属于天然材料的是？",
+      "options": [
+        "塑料",
+        "钢铁",
+        "木材",
+        "玻璃钢"
+      ],
+      "answer": "C",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0042",
+      "type": "single_choice",
+      "subject": "general-tech",
+      "chapter": "第二章",
+      "knowledgePoint": "木工工艺",
+      "difficulty": "medium",
+      "content": "榫卯结构主要用于？",
+      "options": [
+        "金属加工",
+        "木工",
+        "焊接",
+        "铸造"
+      ],
+      "answer": "B",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0043",
+      "type": "single_choice",
+      "subject": "general-tech",
+      "chapter": "第三章",
+      "knowledgePoint": "系统设计",
+      "difficulty": "hard",
+      "content": "系统设计的核心原则是？",
+      "options": [
+        "功能优先",
+        "美观优先",
+        "成本最低",
+        "人机协调"
+      ],
+      "answer": "D",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0044",
+      "type": "single_choice",
+      "subject": "general-tech",
+      "chapter": "第三章",
+      "knowledgePoint": "控制系统",
+      "difficulty": "easy",
+      "content": "控制系统的基本组成不包括？",
+      "options": [
+        "控制器",
+        "执行器",
+        "传感器",
+        "显示器"
+      ],
+      "answer": "D",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0045",
+      "type": "single_choice",
+      "subject": "general-tech",
+      "chapter": "第二章",
+      "knowledgePoint": "金工工艺",
+      "difficulty": "easy",
+      "content": "金工常用的划线工具是？",
+      "options": [
+        "锉刀",
+        "锯子",
+        "划针",
+        "锤子"
+      ],
+      "answer": "C",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0046",
+      "type": "single_choice",
+      "subject": "general-tech",
+      "chapter": "第三章",
+      "knowledgePoint": "流程设计",
+      "difficulty": "medium",
+      "content": "流程图的基本符号中，菱形表示？",
+      "options": [
+        "开始/结束",
+        "操作步骤",
+        "判断/决策",
+        "数据"
+      ],
+      "answer": "C",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    },
+    {
+      "id": "q_0047",
+      "type": "single_choice",
+      "subject": "general-tech",
+      "chapter": "第三章",
+      "knowledgePoint": "电子控制",
+      "difficulty": "hard",
+      "content": "电子控制系统中，反馈的作用是？",
+      "options": [
+        "放大信号",
+        "减小误差",
+        "存储能量",
+        "转换能量"
+      ],
+      "answer": "B",
+      "score": 2,
+      "createdAt": "2026-06-17T07:52:56.817Z"
+    }
+  ],
+  "examResults": [
+    {
+      "id": "er-001",
+      "userId": "student-001",
+      "subject": "info-tech",
+      "examType": "mock",
+      "paperTitle": "信息技术模拟试卷（一）",
+      "score": 128,
+      "totalScore": 150,
+      "correctCount": 26,
+      "totalQuestions": 30,
+      "accuracy": 87,
+      "timeSpent": 2400,
+      "completedAt": "2026-06-10T10:30:00.000Z"
+    },
+    {
+      "id": "er-002",
+      "userId": "student-001",
+      "subject": "info-tech",
+      "examType": "practice",
+      "paperTitle": "信息技术章节练习 - 数据处理",
+      "score": 92,
+      "totalScore:": 100,
+      "correctCount": 18,
+      "totalQuestions": 20,
+      "accuracy": 90,
+      "timeSpent": 1800,
+      "completedAt": "2026-06-12T14:20:00.000Z"
+    },
+    {
+      "id": "er-003",
+      "userId": "student-001",
+      "subject": "general-tech",
+      "examType": "mock",
+      "paperTitle": "通用技术期中测试",
+      "score": 135,
+      "totalScore": 150,
+      "correctCount": 27,
+      "totalQuestions": 30,
+      "accuracy": 90,
+      "timeSpent": 2700,
+      "completedAt": "2026-06-13T11:00:00.000Z"
+    },
+    {
+      "id": "er-004",
+      "userId": "student-002",
+      "subject": "info-tech",
+      "examType": "mock",
+      "paperTitle": "信息技术模拟试卷（一）",
+      "score": 115,
+      "totalScore": 150,
+      "correctCount": 23,
+      "totalQuestions": 30,
+      "accuracy": 77,
+      "timeSpent": 2900,
+      "completedAt": "2026-06-10T10:35:00.000Z"
+    },
+    {
+      "id": "er-005",
+      "userId": "student-002",
+      "subject": "general-tech",
+      "examType": "mock",
+      "paperTitle": "通用技术期中测试",
+      "score": 98,
+      "totalScore": 150,
+      "correctCount": 20,
+      "totalQuestions": 30,
+      "accuracy": 65,
+      "timeSpent": 3100,
+      "completedAt": "2026-06-13T11:05:00.000Z"
+    },
+    {
+      "id": "er-006",
+      "userId": "student-003",
+      "subject": "info-tech",
+      "examType": "mock",
+      "paperTitle": "信息技术模拟试卷（一）",
+      "score": 142,
+      "totalScore": 150,
+      "correctCount": 28,
+      "totalQuestions": 30,
+      "accuracy": 93,
+      "timeSpent": 2200,
+      "completedAt": "2026-06-10T10:40:00.000Z"
+    },
+    {
+      "id": "er-007",
+      "userId": "student-003",
+      "subject": "general-tech",
+      "examType": "mock",
+      "paperTitle": "通用技术期中测试",
+      "score": 140,
+      "totalScore": 150,
+      "correctCount": 28,
+      "totalQuestions": 30,
+      "accuracy": 93,
+      "timeSpent": 2350,
+      "completedAt": "2026-06-13T11:10:00.000Z"
+    },
+    {
+      "id": "er-008",
+      "userId": "student-004",
+      "subject": "info-tech",
+      "examType": "mock",
+      "paperTitle": "信息技术模拟试卷（一）",
+      "score": 85,
+      "totalScore": 150,
+      "correctCount": 17,
+      "totalQuestions": 30,
+      "accuracy": 57,
+      "timeSpent": 3300,
+      "completedAt": "2026-06-10T10:50:00.000Z"
+    },
+    {
+      "id": "er-009",
+      "userId": "student-004",
+      "subject": "info-tech",
+      "examType": "practice",
+      "paperTitle": "信息技术基础练习",
+      "score": 68,
+      "totalScore": 100,
+      "correctCount": 14,
+      "totalQuestions": 20,
+      "accuracy": 70,
+      "timeSpent": 2000,
+      "completedAt": "2026-06-14T16:00:00.000Z"
+    },
+    {
+      "id": "er-010",
+      "userId": "student-005",
+      "subject": "info-tech",
+      "examType": "mock",
+      "paperTitle": "信息技术模拟试卷（一）",
+      "score": 105,
+      "totalScore": 150,
+      "correctCount": 21,
+      "totalQuestions": 30,
+      "accuracy": 70,
+      "timeSpent": 2800,
+      "completedAt": "2026-06-10T11:00:00.000Z"
+    },
+    {
+      "id": "er-011",
+      "userId": "student-005",
+      "subject": "general-tech",
+      "examType": "mock",
+      "paperTitle": "通用技术期中测试",
+      "score": 120,
+      "totalScore": 150,
+      "correctCount": 24,
+      "totalQuestions": 30,
+      "accuracy": 80,
+      "timeSpent": 2600,
+      "completedAt": "2026-06-13T11:20:00.000Z"
+    },
+    {
+      "id": "er-012",
+      "userId": "student-006",
+      "subject": "info-tech",
+      "examType": "mock",
+      "paperTitle": "信息技术模拟试卷（一）",
+      "score": 95,
+      "totalScore": 150,
+      "correctCount": 19,
+      "totalQuestions": 30,
+      "accuracy": 63,
+      "timeSpent": 3200,
+      "completedAt": "2026-06-10T11:15:00.000Z"
+    },
+    {
+      "id": "er-013",
+      "userId": "student-001",
+      "subject": "info-tech",
+      "examType": "mock",
+      "paperTitle": "信息技术模拟试卷（二）",
+      "score": 138,
+      "totalScore": 150,
+      "correctCount": 28,
+      "totalQuestions": 30,
+      "accuracy": 92,
+      "timeSpent": 2300,
+      "completedAt": "2026-06-15T09:30:00.000Z"
+    },
+    {
+      "id": "er-014",
+      "userId": "student-002",
+      "subject": "info-tech",
+      "examType": "mock",
+      "paperTitle": "信息技术模拟试卷（二）",
+      "score": 120,
+      "totalScore": 150,
+      "correctCount": 24,
+      "totalQuestions": 30,
+      "accuracy": 80,
+      "timeSpent": 2700,
+      "completedAt": "2026-06-15T09:40:00.000Z"
+    },
+    {
+      "id": "er-015",
+      "userId": "student-003",
+      "subject": "info-tech",
+      "examType": "mock",
+      "paperTitle": "信息技术模拟试卷（二）",
+      "score": 145,
+      "totalScore": 150,
+      "correctCount": 29,
+      "totalQuestions": 30,
+      "accuracy": 97,
+      "timeSpent": 2100,
+      "completedAt": "2026-06-15T09:50:00.000Z"
+    },
+    {
+      "id": "er-016",
+      "userId": "student-001",
+      "subject": "general-tech",
+      "examType": "practice",
+      "paperTitle": "通用技术设计练习",
+      "score": 88,
+      "totalScore": 100,
+      "correctCount": 18,
+      "totalQuestions": 20,
+      "accuracy": 88,
+      "timeSpent": 1700,
+      "completedAt": "2026-06-16T15:40:00.000Z"
+    },
+    {
+      "id": "er-017",
+      "userId": "student-002",
+      "subject": "info-tech",
+      "examType": "practice",
+      "paperTitle": "信息技术算法练习",
+      "score": 75,
+      "totalScore": 100,
+      "correctCount": 15,
+      "totalQuestions": 20,
+      "accuracy": 75,
+      "timeSpent": 1900,
+      "completedAt": "2026-06-16T16:00:00.000Z"
+    },
+    {
+      "id": "er-018",
+      "userId": "student-005",
+      "subject": "info-tech",
+      "examType": "practice",
+      "paperTitle": "信息技术网络基础练习",
+      "score": 82,
+      "totalScore": 100,
+      "correctCount": 16,
+      "totalQuestions": 20,
+      "accuracy": 80,
+      "timeSpent": 1850,
+      "completedAt": "2026-06-16T16:30:00.000Z"
+    },
+    {
+      "id": "er-019",
+      "userId": "student-003",
+      "subject": "general-tech",
+      "examType": "practice",
+      "paperTitle": "通用技术结构设计练习",
+      "score": 94,
+      "totalScore": 100,
+      "correctCount": 19,
+      "totalQuestions": 20,
+      "accuracy": 94,
+      "timeSpent": 1600,
+      "completedAt": "2026-06-16T17:00:00.000Z"
+    },
+    {
+      "id": "er-020",
+      "userId": "student-004",
+      "subject": "general-tech",
+      "examType": "mock",
+      "paperTitle": "通用技术期中测试",
+      "score": 78,
+      "totalScore": 150,
+      "correctCount": 16,
+      "totalQuestions": 30,
+      "accuracy": 52,
+      "timeSpent": 3400,
+      "completedAt": "2026-06-13T11:25:00.000Z"
+    }
+  ],
+  "messages": [],
+  "message_reads": [],
+  "schools": [
+    {
+      "id": "school-001",
+      "name": "昆明市第一中学",
+      "code": "530101",
+      "address": "昆明市五华区"
+    },
+    {
+      "id": "school-002",
+      "name": "昆明市第二中学",
+      "code": "530102",
+      "address": "昆明市盘龙区"
+    },
+    {
+      "id": "school-003",
+      "name": "云南师范大学附属中学",
+      "code": "530103",
+      "address": "昆明市呈贡区"
+    }
+  ],
+  "settings": {},
+  "papers": [
+    {
+      "id": "paper_test_001",
+      "title": "信息技术基础测试卷",
+      "subject": "info-tech",
+      "examType": "mock",
+      "totalQuestions": 5,
+      "totalScore": 10,
+      "duration": 30,
+      "difficulty": "medium",
+      "status": "published",
+      "questions": [
+        "q_test_001",
+        "q_test_002",
+        "q_test_003",
+        "q_test_004",
+        "q_test_005"
+      ],
+      "questionConfig": [
+        {
+          "type": "single_choice",
+          "count": 2,
+          "scorePerQuestion": 2
+        },
+        {
+          "type": "true_false",
+          "count": 1,
+          "scorePerQuestion": 1
+        },
+        {
+          "type": "multi_choice",
+          "count": 1,
+          "scorePerQuestion": 3
+        },
+        {
+          "type": "fill_blank",
+          "count": 1,
+          "scorePerQuestion": 2
+        }
+      ],
+      "createdBy": "teacher-001",
+      "createdAt": "2026-06-17T07:30:08.306Z",
+      "publishedAt": "2026-06-17T07:30:08.306Z"
+    },
+    {
+      "id": "paper_1781682916437",
+      "title": "111",
+      "subject": "info-tech",
+      "totalScore": 60,
+      "timeLimit": 30,
+      "questionCount": 20,
+      "questions": [
+        {
+          "questionId": "q_0009",
+          "score": 3,
+          "order": 1
+        },
+        {
+          "questionId": "q_0008",
+          "score": 3,
+          "order": 2
+        },
+        {
+          "questionId": "q_0007",
+          "score": 3,
+          "order": 3
+        },
+        {
+          "questionId": "q_0018",
+          "score": 3,
+          "order": 4
+        },
+        {
+          "questionId": "q_0016",
+          "score": 3,
+          "order": 5
+        },
+        {
+          "questionId": "q_0012",
+          "score": 3,
+          "order": 6
+        },
+        {
+          "questionId": "q_0014",
+          "score": 3,
+          "order": 7
+        },
+        {
+          "questionId": "q_0011",
+          "score": 3,
+          "order": 8
+        },
+        {
+          "questionId": "q_0021",
+          "score": 3,
+          "order": 9
+        },
+        {
+          "questionId": "q_0020",
+          "score": 3,
+          "order": 10
+        },
+        {
+          "questionId": "q_0022",
+          "score": 4,
+          "order": 11
+        },
+        {
+          "questionId": "q_0023",
+          "score": 4,
+          "order": 12
+        },
+        {
+          "questionId": "q_test_004",
+          "score": 4,
+          "order": 13
+        },
+        {
+          "questionId": "q_0024",
+          "score": 4,
+          "order": 14
+        },
+        {
+          "questionId": "q_0026",
+          "score": 4,
+          "order": 15
+        },
+        {
+          "questionId": "q_test_003",
+          "score": 2,
+          "order": 16
+        },
+        {
+          "questionId": "q_0028",
+          "score": 2,
+          "order": 17
+        },
+        {
+          "questionId": "q_0030",
+          "score": 2,
+          "order": 18
+        },
+        {
+          "questionId": "q_0033",
+          "score": 2,
+          "order": 19
+        },
+        {
+          "questionId": "q_0034",
+          "score": 2,
+          "order": 20
+        }
+      ],
+      "createdBy": "unknown",
+      "createdAt": "2026-06-17T07:55:16.437Z",
+      "status": "published",
+      "publishedAt": "2026-06-17T07:55:19.434Z"
+    }
+  ]
+}
